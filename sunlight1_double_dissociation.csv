@@ -1,0 +1,37 @@
+limited_at,corrected,matched,limited_atp,atp,restored
+riboflavin/FAD (FADH2:ubiquinone),riboflavin/FAD (FADH2:ubiquinone),True,70.26,70.35,0.09
+riboflavin/FAD (FADH2:ubiquinone),coenzyme Q10 (Complex III),False,70.26,70.26,-0.0
+riboflavin/FAD (FADH2:ubiquinone),NAD+ (Complex I),False,70.26,70.26,-0.0
+riboflavin/FAD (FADH2:ubiquinone),ATP synthase,False,70.26,70.26,-0.0
+riboflavin/FAD (FADH2:ubiquinone),Complex II (succinate:quinone),False,70.26,70.26,-0.0
+riboflavin/FAD (FADH2:ubiquinone),mitochondrial pyrophosphatase,False,70.26,70.26,-0.0
+coenzyme Q10 (Complex III),riboflavin/FAD (FADH2:ubiquinone),False,59.1,59.1,0.0
+coenzyme Q10 (Complex III),coenzyme Q10 (Complex III),True,59.1,70.35,11.25
+coenzyme Q10 (Complex III),NAD+ (Complex I),False,59.1,59.1,-0.0
+coenzyme Q10 (Complex III),ATP synthase,False,59.1,59.1,-0.0
+coenzyme Q10 (Complex III),Complex II (succinate:quinone),False,59.1,59.1,-0.0
+coenzyme Q10 (Complex III),mitochondrial pyrophosphatase,False,59.1,59.1,-0.0
+NAD+ (Complex I),riboflavin/FAD (FADH2:ubiquinone),False,65.71,65.71,-0.0
+NAD+ (Complex I),coenzyme Q10 (Complex III),False,65.71,65.71,-0.0
+NAD+ (Complex I),NAD+ (Complex I),True,65.71,70.35,4.64
+NAD+ (Complex I),ATP synthase,False,65.71,65.71,0.0
+NAD+ (Complex I),Complex II (succinate:quinone),False,65.71,65.71,0.0
+NAD+ (Complex I),mitochondrial pyrophosphatase,False,65.71,65.71,0.0
+ATP synthase,riboflavin/FAD (FADH2:ubiquinone),False,57.92,57.92,-0.0
+ATP synthase,coenzyme Q10 (Complex III),False,57.92,57.92,-0.0
+ATP synthase,NAD+ (Complex I),False,57.92,57.92,-0.0
+ATP synthase,ATP synthase,True,57.92,70.35,12.43
+ATP synthase,Complex II (succinate:quinone),False,57.92,57.92,-0.0
+ATP synthase,mitochondrial pyrophosphatase,False,57.92,57.92,0.0
+Complex II (succinate:quinone),riboflavin/FAD (FADH2:ubiquinone),False,70.35,70.35,0.0
+Complex II (succinate:quinone),coenzyme Q10 (Complex III),False,70.35,70.35,-0.0
+Complex II (succinate:quinone),NAD+ (Complex I),False,70.35,70.35,-0.0
+Complex II (succinate:quinone),ATP synthase,False,70.35,70.35,-0.0
+Complex II (succinate:quinone),Complex II (succinate:quinone),True,70.35,70.35,0.0
+Complex II (succinate:quinone),mitochondrial pyrophosphatase,False,70.35,70.35,0.0
+mitochondrial pyrophosphatase,riboflavin/FAD (FADH2:ubiquinone),False,70.29,70.29,-0.0
+mitochondrial pyrophosphatase,coenzyme Q10 (Complex III),False,70.29,70.29,-0.0
+mitochondrial pyrophosphatase,NAD+ (Complex I),False,70.29,70.29,-0.0
+mitochondrial pyrophosphatase,ATP synthase,False,70.29,70.29,0.0
+mitochondrial pyrophosphatase,Complex II (succinate:quinone),False,70.29,70.29,-0.0
+mitochondrial pyrophosphatase,mitochondrial pyrophosphatase,True,70.29,70.35,0.06

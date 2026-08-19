@@ -1,0 +1,210 @@
+{
+ "diet_sensitivity": [
+  {
+   "diet": "balanced",
+   "node": "riboflavin/FAD",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.5
+  },
+  {
+   "diet": "balanced",
+   "node": "coenzyme Q10",
+   "cco_dark": 4.75,
+   "cco_relieved": 0.0,
+   "node_dark": 0.0,
+   "node_relieved": 2.0
+  },
+  {
+   "diet": "balanced",
+   "node": "NAD+",
+   "cco_dark": 4.75,
+   "cco_relieved": 0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "balanced",
+   "node": "ATP synthase",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": 0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "glucose-only",
+   "node": "coenzyme Q10",
+   "cco_dark": 5.0,
+   "cco_relieved": 0.0,
+   "node_dark": 0.0,
+   "node_relieved": 2.0
+  },
+  {
+   "diet": "glucose-only",
+   "node": "NAD+",
+   "cco_dark": 5.0,
+   "cco_relieved": -0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "glucose-only",
+   "node": "ATP synthase",
+   "cco_dark": 5.0,
+   "cco_relieved": -0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "fat-heavy",
+   "node": "riboflavin/FAD",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": 0.0,
+   "node_relieved": 1.5
+  },
+  {
+   "diet": "fat-heavy",
+   "node": "coenzyme Q10",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": 0.0,
+   "node_relieved": 2.0
+  },
+  {
+   "diet": "fat-heavy",
+   "node": "NAD+",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": 0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "fat-heavy",
+   "node": "ATP synthase",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": 0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "low-substrate",
+   "node": "riboflavin/FAD",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.5
+  },
+  {
+   "diet": "low-substrate",
+   "node": "coenzyme Q10",
+   "cco_dark": 4.75,
+   "cco_relieved": 0.0,
+   "node_dark": 0.0,
+   "node_relieved": 2.0
+  },
+  {
+   "diet": "low-substrate",
+   "node": "NAD+",
+   "cco_dark": 4.75,
+   "cco_relieved": 0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.0
+  },
+  {
+   "diet": "low-substrate",
+   "node": "ATP synthase",
+   "cco_dark": 4.75,
+   "cco_relieved": -0.0,
+   "node_dark": -0.0,
+   "node_relieved": 1.0
+  }
+ ],
+ "objective_sensitivity": [
+  {
+   "node": "riboflavin/FAD",
+   "cco_dark": 0.0,
+   "cco_relieved": 0.0,
+   "node_relieved": 0.0
+  },
+  {
+   "node": "coenzyme Q10",
+   "cco_dark": 0.0,
+   "cco_relieved": 0.0,
+   "node_relieved": 0.0
+  },
+  {
+   "node": "NAD+",
+   "cco_dark": 0.0,
+   "cco_relieved": 0.0,
+   "node_relieved": 0.0
+  },
+  {
+   "node": "ATP synthase",
+   "cco_dark": 0.0,
+   "cco_relieved": 0.0,
+   "node_relieved": 0.0
+  }
+ ],
+ "loopless_pfba": {
+  "dark": {
+   "fba": 44.25,
+   "loopless_atp": 44.25,
+   "pfba_atp": 44.25,
+   "pfba_cco": 8.55
+  },
+  "relieved": {
+   "fba": 70.35,
+   "loopless_atp": 70.35,
+   "pfba_atp": 70.35,
+   "pfba_cco": 14.25
+  }
+ },
+ "fva_99": {
+  "dark": {
+   "MAR06911": [
+    0.0,
+    0.48
+   ],
+   "MAR06918": [
+    16.8787,
+    17.1
+   ],
+   "MAR06921": [
+    14.0886,
+    17.1
+   ],
+   "MAR06916": [
+    39.0489,
+    43.1925
+   ],
+   "MAR06914": [
+    8.4568,
+    8.55
+   ]
+  },
+  "relieved": {
+   "MAR06911": [
+    0.0,
+    1.0035
+   ],
+   "MAR06918": [
+    28.0732,
+    28.5
+   ],
+   "MAR06921": [
+    22.4965,
+    24.138
+   ],
+   "MAR06916": [
+    64.3724,
+    66.3225
+   ],
+   "MAR06914": [
+    14.04,
+    14.25
+   ]
+  }
+ }
+}

@@ -1,0 +1,65 @@
+individual,primary_node,primary_capacity,response,responder,rescue_matched,rescue_unrelated,unrelated_node
+0,riboflavin/FAD,0.646,21.2513,True,,,
+1,coenzyme Q10,0.875,19.125,False,19.7939,19.125,NAD+
+2,NAD+,0.964,19.0123,False,19.0123,21.291,ATP synthase
+3,ATP synthase,0.404,-0.0,False,33.4204,0.0,riboflavin/FAD
+4,riboflavin/FAD,0.787,21.0805,True,,,
+5,coenzyme Q10,0.677,7.839,False,23.2921,7.839,ATP synthase
+6,NAD+,0.738,19.1837,False,24.597,19.1951,riboflavin/FAD
+7,ATP synthase,0.822,15.1033,False,20.6955,15.1033,coenzyme Q10
+8,riboflavin/FAD,0.812,24.4116,True,,,
+9,coenzyme Q10,0.648,6.186,False,20.1198,6.186,riboflavin/FAD
+10,NAD+,0.452,14.9115,False,26.0366,16.65,coenzyme Q10
+11,ATP synthase,0.531,-0.0,False,24.2913,-0.0,NAD+
+12,riboflavin/FAD,0.406,19.7287,False,19.729,19.7287,coenzyme Q10
+13,coenzyme Q10,0.44,3.45,False,29.1333,3.45,NAD+
+14,NAD+,0.422,14.4501,False,23.3628,14.4501,ATP synthase
+15,ATP synthase,0.445,-0.0,False,30.5783,0.0,riboflavin/FAD
+16,riboflavin/FAD,0.606,21.519,True,,,
+17,coenzyme Q10,0.603,3.621,False,24.2114,3.621,ATP synthase
+18,NAD+,0.928,21.69,True,,,
+19,ATP synthase,0.783,12.5624,False,23.058,12.5624,coenzyme Q10
+20,riboflavin/FAD,0.757,19.467,False,19.467,19.467,ATP synthase
+21,coenzyme Q10,0.421,3.45,False,31.2923,3.45,riboflavin/FAD
+22,NAD+,0.419,16.3875,False,23.4975,16.632,coenzyme Q10
+23,ATP synthase,0.992,19.695,False,19.695,19.695,NAD+
+24,riboflavin/FAD,0.996,20.6179,False,20.6181,20.6179,coenzyme Q10
+25,coenzyme Q10,0.423,3.45,False,33.4906,3.45,NAD+
+26,NAD+,0.57,13.8804,False,20.9717,13.8804,ATP synthase
+27,ATP synthase,0.799,13.6049,False,23.1289,13.6049,riboflavin/FAD
+28,riboflavin/FAD,0.731,21.255,True,,,
+29,coenzyme Q10,0.603,3.621,False,23.2097,3.621,ATP synthase
+30,NAD+,0.804,19.1726,False,21.519,19.1873,riboflavin/FAD
+31,ATP synthase,0.842,16.4063,False,21.69,16.4063,coenzyme Q10
+32,riboflavin/FAD,0.885,21.234,True,,,
+33,coenzyme Q10,0.692,8.694,False,24.1833,8.694,riboflavin/FAD
+34,NAD+,0.543,15.6951,False,25.512,16.6068,coenzyme Q10
+35,ATP synthase,0.578,0.1621,False,20.6504,0.1621,NAD+
+36,riboflavin/FAD,0.482,19.866,False,19.866,23.832,coenzyme Q10
+37,coenzyme Q10,0.498,3.45,False,31.1794,3.45,NAD+
+38,NAD+,0.526,13.3604,False,21.2418,13.3604,ATP synthase
+39,ATP synthase,0.482,0.0,False,30.9053,-0.0,riboflavin/FAD
+40,riboflavin/FAD,0.745,19.524,False,19.524,19.524,NAD+
+41,coenzyme Q10,0.676,7.782,False,22.6368,7.782,ATP synthase
+42,NAD+,0.558,13.9515,False,21.5496,13.9666,riboflavin/FAD
+43,ATP synthase,0.655,4.2233,False,21.6665,4.2232,coenzyme Q10
+44,riboflavin/FAD,0.578,23.3781,True,,,
+45,coenzyme Q10,0.691,8.637,False,21.6153,8.637,riboflavin/FAD
+46,NAD+,0.931,19.5497,False,19.5498,19.8592,coenzyme Q10
+47,ATP synthase,0.597,0.9439,False,23.2154,0.9439,NAD+
+48,riboflavin/FAD,0.99,20.322,False,20.322,23.2848,coenzyme Q10
+49,coenzyme Q10,0.597,3.45,False,22.6152,3.45,NAD+
+50,NAD+,0.735,18.3445,False,23.058,18.3445,ATP synthase
+51,ATP synthase,0.412,0.0,False,34.8298,0.0,riboflavin/FAD
+52,riboflavin/FAD,0.522,19.752,False,19.752,19.752,NAD+
+53,coenzyme Q10,0.834,16.788,False,23.6014,16.788,ATP synthase
+54,NAD+,0.904,21.3084,True,,,
+55,ATP synthase,0.656,4.2884,False,19.809,4.2884,coenzyme Q10
+56,riboflavin/FAD,0.908,22.7362,True,,,
+57,coenzyme Q10,0.531,3.45,False,23.0756,3.45,riboflavin/FAD
+58,NAD+,0.687,15.6975,False,19.8359,18.9663,coenzyme Q10
+59,ATP synthase,0.823,15.1685,False,24.255,15.1685,NAD+
+60,riboflavin/FAD,0.992,19.1426,False,19.1426,19.1426,coenzyme Q10
+61,coenzyme Q10,0.737,11.259,False,24.1546,11.259,NAD+
+62,NAD+,0.453,16.0439,False,25.0942,16.0439,ATP synthase
+63,ATP synthase,0.735,9.4353,False,21.006,9.4353,riboflavin/FAD

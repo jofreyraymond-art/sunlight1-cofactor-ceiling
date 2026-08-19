@@ -1,0 +1,85 @@
+{
+ "replete_ceiling": 70.35,
+ "cco_flux": 14.25,
+ "dark_fraction": 0.6,
+ "tight_fraction": 0.8,
+ "node_flux": {
+  "MAR06911": 0.3,
+  "MAR06918": 28.5,
+  "MAR06921": 23.2,
+  "MAR06916": 65.15,
+  "MAR04652": 5.0,
+  "MAR06912": 0.6,
+  "MAR06914": 14.25
+ },
+ "sweep_points": 105,
+ "reassignment": [
+  {
+   "node": "MAR06911",
+   "label": "riboflavin/FAD (FADH2:ubiquinone)",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": 0.0,
+   "light_atp": 70.26,
+   "light_dual_cco": -0.0,
+   "light_dual_node": 1.5,
+   "response": 26.01
+  },
+  {
+   "node": "MAR06918",
+   "label": "coenzyme Q10 (Complex III)",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": 0.0,
+   "light_atp": 59.1,
+   "light_dual_cco": -0.0,
+   "light_dual_node": 2.0,
+   "response": 14.85
+  },
+  {
+   "node": "MAR06921",
+   "label": "NAD+ (Complex I)",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": 0.0,
+   "light_atp": 65.71,
+   "light_dual_cco": 0.0,
+   "light_dual_node": 1.0,
+   "response": 21.46
+  },
+  {
+   "node": "MAR06916",
+   "label": "ATP synthase",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": -0.0,
+   "light_atp": 57.92,
+   "light_dual_cco": -0.0,
+   "light_dual_node": 1.0,
+   "response": 13.67
+  },
+  {
+   "node": "MAR04652",
+   "label": "Complex II (succinate:quinone)",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": -0.0,
+   "light_atp": 70.35,
+   "light_dual_cco": -0.0,
+   "light_dual_node": 0.0,
+   "response": 26.1
+  },
+  {
+   "node": "MAR06912",
+   "label": "mitochondrial pyrophosphatase",
+   "dark_atp": 44.25,
+   "dark_dual_cco": 4.75,
+   "dark_dual_node": 0.0,
+   "light_atp": 70.29,
+   "light_dual_cco": 0.0,
+   "light_dual_node": 0.5,
+   "response": 26.04
+  }
+ ],
+ "double_dissociation_rows": 36
+}

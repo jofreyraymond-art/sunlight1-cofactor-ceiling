@@ -1,0 +1,106 @@
+individual,node,cco_fraction,cco_bound,atp
+replete,,0.4,5.7,30.3241
+replete,,0.46,6.555,34.5107
+replete,,0.52,7.41,38.6972
+replete,,0.58,8.265,42.8838
+replete,,0.64,9.12,46.9575
+replete,,0.7,9.975,51.0188
+replete,,0.76,10.83,55.08
+replete,,0.82,11.685,59.1413
+replete,,0.88,12.54,63.2025
+replete,,0.94,13.395,66.9233
+replete,,1.0,14.25,70.35
+replete,,1.06,15.105,70.35
+replete,,1.12,15.96,70.35
+replete,,1.18,16.815,70.35
+replete,,1.24,17.67,70.35
+replete,,1.3,18.525,70.35
+replete,,1.36,19.38,70.35
+replete,,1.42,20.235,70.35
+replete,,1.48,21.09,70.35
+replete,,1.54,21.945,70.35
+replete,,1.6,22.8,70.35
+ATP synthase,MAR06916,0.4,5.7,30.3241
+ATP synthase,MAR06916,0.46,6.555,34.5107
+ATP synthase,MAR06916,0.52,7.41,38.6972
+ATP synthase,MAR06916,0.58,8.265,42.8838
+ATP synthase,MAR06916,0.64,9.12,46.9575
+ATP synthase,MAR06916,0.7,9.975,51.0188
+ATP synthase,MAR06916,0.76,10.83,55.08
+ATP synthase,MAR06916,0.82,11.685,57.92
+ATP synthase,MAR06916,0.88,12.54,57.92
+ATP synthase,MAR06916,0.94,13.395,57.92
+ATP synthase,MAR06916,1.0,14.25,57.92
+ATP synthase,MAR06916,1.06,15.105,57.92
+ATP synthase,MAR06916,1.12,15.96,57.92
+ATP synthase,MAR06916,1.18,16.815,57.92
+ATP synthase,MAR06916,1.24,17.67,57.92
+ATP synthase,MAR06916,1.3,18.525,57.92
+ATP synthase,MAR06916,1.36,19.38,57.92
+ATP synthase,MAR06916,1.42,20.235,57.92
+ATP synthase,MAR06916,1.48,21.09,57.92
+ATP synthase,MAR06916,1.54,21.945,57.92
+ATP synthase,MAR06916,1.6,22.8,57.92
+coenzyme Q10 (Complex III),MAR06918,0.4,5.7,30.3241
+coenzyme Q10 (Complex III),MAR06918,0.46,6.555,34.5107
+coenzyme Q10 (Complex III),MAR06918,0.52,7.41,38.6972
+coenzyme Q10 (Complex III),MAR06918,0.58,8.265,42.8838
+coenzyme Q10 (Complex III),MAR06918,0.64,9.12,46.9575
+coenzyme Q10 (Complex III),MAR06918,0.7,9.975,51.0188
+coenzyme Q10 (Complex III),MAR06918,0.76,10.83,55.08
+coenzyme Q10 (Complex III),MAR06918,0.82,11.685,58.0013
+coenzyme Q10 (Complex III),MAR06918,0.88,12.54,58.6425
+coenzyme Q10 (Complex III),MAR06918,0.94,13.395,58.9433
+coenzyme Q10 (Complex III),MAR06918,1.0,14.25,59.1
+coenzyme Q10 (Complex III),MAR06918,1.06,15.105,59.1
+coenzyme Q10 (Complex III),MAR06918,1.12,15.96,59.1
+coenzyme Q10 (Complex III),MAR06918,1.18,16.815,59.1
+coenzyme Q10 (Complex III),MAR06918,1.24,17.67,59.1
+coenzyme Q10 (Complex III),MAR06918,1.3,18.525,59.1
+coenzyme Q10 (Complex III),MAR06918,1.36,19.38,59.1
+coenzyme Q10 (Complex III),MAR06918,1.42,20.235,59.1
+coenzyme Q10 (Complex III),MAR06918,1.48,21.09,59.1
+coenzyme Q10 (Complex III),MAR06918,1.54,21.945,59.1
+coenzyme Q10 (Complex III),MAR06918,1.6,22.8,59.1
+NAD+ (Complex I),MAR06921,0.4,5.7,30.3241
+NAD+ (Complex I),MAR06921,0.46,6.555,34.5107
+NAD+ (Complex I),MAR06921,0.52,7.41,38.6972
+NAD+ (Complex I),MAR06921,0.58,8.265,42.8838
+NAD+ (Complex I),MAR06921,0.64,9.12,46.9575
+NAD+ (Complex I),MAR06921,0.7,9.975,51.0188
+NAD+ (Complex I),MAR06921,0.76,10.83,54.9891
+NAD+ (Complex I),MAR06921,0.82,11.685,58.465
+NAD+ (Complex I),MAR06921,0.88,12.54,61.03
+NAD+ (Complex I),MAR06921,0.94,13.395,63.43
+NAD+ (Complex I),MAR06921,1.0,14.25,65.71
+NAD+ (Complex I),MAR06921,1.06,15.105,65.71
+NAD+ (Complex I),MAR06921,1.12,15.96,65.71
+NAD+ (Complex I),MAR06921,1.18,16.815,65.71
+NAD+ (Complex I),MAR06921,1.24,17.67,65.71
+NAD+ (Complex I),MAR06921,1.3,18.525,65.71
+NAD+ (Complex I),MAR06921,1.36,19.38,65.71
+NAD+ (Complex I),MAR06921,1.42,20.235,65.71
+NAD+ (Complex I),MAR06921,1.48,21.09,65.71
+NAD+ (Complex I),MAR06921,1.54,21.945,65.71
+NAD+ (Complex I),MAR06921,1.6,22.8,65.71
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.4,5.7,30.3241
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.46,6.555,34.5107
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.52,7.41,38.6972
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.58,8.265,42.8838
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.64,9.12,46.9575
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.7,9.975,51.0187
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.76,10.83,55.08
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.82,11.685,59.1412
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.88,12.54,63.2025
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,0.94,13.395,66.9233
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.0,14.25,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.06,15.105,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.12,15.96,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.18,16.815,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.24,17.67,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.3,18.525,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.36,19.38,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.42,20.235,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.48,21.09,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.54,21.945,70.26
+riboflavin/FAD (FADH2:ubiquinone),MAR06911,1.6,22.8,70.26

@@ -1,0 +1,7 @@
+node,label,dark_atp,dark_dual_cco,dark_dual_node,light_atp,light_dual_cco,light_dual_node,response
+MAR06911,riboflavin/FAD (FADH2:ubiquinone),44.25,4.75,0.0,70.26,-0.0,1.5,26.01
+MAR06918,coenzyme Q10 (Complex III),44.25,4.75,0.0,59.1,-0.0,2.0,14.85
+MAR06921,NAD+ (Complex I),44.25,4.75,0.0,65.71,0.0,1.0,21.46
+MAR06916,ATP synthase,44.25,4.75,-0.0,57.92,-0.0,1.0,13.67
+MAR04652,Complex II (succinate:quinone),44.25,4.75,-0.0,70.35,-0.0,0.0,26.1
+MAR06912,mitochondrial pyrophosphatase,44.25,4.75,0.0,70.29,0.0,0.5,26.04
