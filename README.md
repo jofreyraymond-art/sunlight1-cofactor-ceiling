@@ -8,8 +8,8 @@ Correspondence: jofrey.raymond@nm-aist.ac.tz
 
 ## What this archive contains
 
-`code/` — six Python scripts. Four compute; two render figures.
-`results/` — every file the scripts emit, plus the four manuscript figures at 300 DPI.
+All files sit at the repository root: six Python scripts (four compute, two render
+figures), every result file they emit, and the four manuscript figures at 300 DPI.
 
 Every number in the manuscript comes from these files. Nothing is hand-entered.
 
@@ -29,7 +29,8 @@ reconstruction. It is not included in this archive; download `Human-GEM.xml` fro
 
     https://github.com/SysBioChalmers/Human-GEM   (main branch)
 
-and place it beside the scripts. The file used for every result reported here has
+and place it in the repository root beside the scripts. The file used for every
+result reported here has
 
     SHA-256  cc5a4383c6116b0c91f4db089cc640f29aec7e840249b573b74d3792c9ca4a7a
 
@@ -51,7 +52,7 @@ otherwise re-import and re-load the model in each worker.
 
 ## Reproducing
 
-Place `Human-GEM.xml` in `code/`, then from that directory:
+Download `Human-GEM.xml` into the repository root, then:
 
     python3 sunlight1_cofactor_ceiling.py     # ~6 min
     python3 sunlight1_titration.py            # ~8 min
